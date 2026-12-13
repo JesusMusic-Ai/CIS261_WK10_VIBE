@@ -1,6 +1,7 @@
 #James R. Laudermilk
 #CIS261
 #WK10 VIBE Coding
+# VIBE generated the calculator from the lab prompt using a list of dictionaries.
 
 import math
 import os
